@@ -1,5 +1,4 @@
-﻿using Hotel_Reservation_System;
-using System;
+﻿using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
@@ -35,10 +34,10 @@ namespace Hotel_Reservation_System
                 Console.WriteLine($"Price Per Night: {PricePerNight}");
                 Console.WriteLine($"Capacity: {Capacity} guests");
                 Console.WriteLine($"Floor: {FloorNumber}");
-            }
+    }
 
 
-        }
+}
 
         public void MarkAsBooked()
         {
